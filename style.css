@@ -1,0 +1,144 @@
+/* RESET */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #0E1A2B;
+    color: white;
+}
+
+/* PAGE SYSTEM */
+.page {
+    display: none;
+    min-height: 100vh;
+    padding: 40px;
+}
+
+.active {
+    display: block;
+}
+
+.center {
+    text-align: center;
+    margin-top: 15%;
+}
+
+/* BUTTON */
+button {
+    padding: 10px 20px;
+    background: white;
+    color: #0E1A2B;
+    border: none;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+button:hover {
+    opacity: 0.8;
+}
+
+/* INPUT */
+input {
+    padding: 10px;
+    margin-top: 20px;
+    width: 200px;
+    text-align: center;
+}
+
+.hint {
+    font-size: 12px;
+    opacity: 0.6;
+}
+
+/* MAIN PAGE */
+.title {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.subtitle {
+    text-align: center;
+    opacity: 0.7;
+}
+
+#countdown {
+    text-align: center;
+    margin-bottom: 40px;
+    opacity: 0.8;
+}
+
+/* GALLERY */
+.gallery {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+/* CARD */
+.card {
+    background: #13263C;
+    padding: 15px;
+    cursor: pointer;
+}
+
+.card-images {
+    display: flex;
+    gap: 5px;
+}
+
+.card-images img {
+    width: 50%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.card p {
+    font-size: 14px;
+    margin-top: 10px;
+    opacity: 0.8;
+}
+
+/* POPUP */
+.popup {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.8);
+    justify-content: center;
+    align-items: center;
+}
+
+.popup-content {
+    background: #13263C;
+    padding: 20px;
+    width: 60%;
+}
+
+.popup-content img {
+    width: 49%;
+    height: 300px;
+    object-fit: cover;
+}
+
+.close {
+    float: right;
+    cursor: pointer;
+}
+
+/* NOTIFICATION */
+.notif {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    background: #1C2F4A;
+    color: white;
+    padding: 15px 20px;
+    border-radius: 10px;
+    display: none;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    animation: slideIn 0.3s ease;
+}
+
+@keyframes slideIn {
+    from { transform: translateX(100px); opacity: 0; }
+    to { transform: translateX(0); opacity: 1; }
+}

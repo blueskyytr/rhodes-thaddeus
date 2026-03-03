@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>THIS FOR U BATMAN</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- OPENING PAGE -->
+<div id="opening" class="page active">
+    <div class="center">
+        <h1>Identitas terdeteksi. Apakah Anda Grego?</h1>
+        <p> Permintaan tidak dikenali oleh sistem. Identitas pengguna belum terverifikasi.<br>Jika Anda adalah Grego, maka akses Anda termasuk prioritas utama pemilik sistem.<br>Namun apabila bukan, sistem akan membatasi interaksi karena protokol privasi aktif.<br>Silakan lakukan verifikasi atau keluar dari sistem.</p>
+        <button onclick="showLetter()">Buka Surat</button>
+    </div>
+</div>
+
+<!-- LOVE LETTER -->
+<div id="letter" class="page">
+    <div class="center">
+        <h2>Hai batman?</h2>
+        <p>
+            Terima kasih sudah bertahan.<br>
+            Terima kasih sudah memilih aku setiap hari.<br>
+            Ini hal kecil dari aku, selamat menemukan passwordnya<br><br>
+			clue 1: kamu melihatku, mengenalku dan mulai menghampiriku
+        </p>
+        <button onclick="showLogin()">psst, tap me</button>
+    </div>
+</div>
+
+<!-- LOGIN PAGE -->
+<div id="login" class="page">
+    <div class="center">
+        <h2>Enter the password</h2>
+        <input type="password" id="password" placeholder="Password">
+        <p class="hint">hint: aku melihat kata yang membuatku tersenyum.</p>
+        <button onclick="checkPassword()">Unlock</button>
+    </div>
+</div>
+
+<!-- MAIN PAGE -->
+<div id="main" class="page">
+    <h1 class="title">YOU ARE MY WHOLE WORLD.</h1>
+    <p class="subtitle">With each passing day, I fall for you more than the last.<br>My love for you has always been deeper than all the words I’ve spoken.</p>
+    <p id="countdown"></p>
+
+    <div id="gallery" class="gallery">
+        <!-- Cards will appear here -->
+    </div>
+</div>
+
+<!-- POPUP -->
+<div id="popup" class="popup">
+    <div class="popup-content">
+        <span onclick="closePopup()" class="close">X</span>
+        <div id="popup-images"></div>
+        <p id="popup-caption"></p>
+        <p id="popup-date"></p>
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+<!-- NOTIFICATION -->
+<div id="notif" class="notif"></div>
+</body>
+</html>
